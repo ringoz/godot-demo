@@ -11,14 +11,14 @@
     "lint": "bun check && oxlint"
   },
   "dependencies": {
-    "@ringozz/react-godot": "^4.7.2-661",
-    "react": "^19.3.0"
+    "@ringozz/react-godot": "^4.7.2-680",
+    "react": "^19.3.1"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.3",
+    "@types/bun": "^1.4.4",
     "@types/node": "^26.6.5",
     "@types/react": "^19.3.0",
-    "oxlint": "^1.88.0"
+    "oxlint": "^1.89.0"
   },
-  "packageManager": "bun@1.4.3"
+  "packageManager": "bun@1.4.4"
 }
